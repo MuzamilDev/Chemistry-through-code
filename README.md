@@ -1,2 +1,2 @@
-# Avogardro-Chemistry
-This repository is related to chemistry where students will see Avogardro 
+# Code-in-chemistry
+Code to solve chemistry problems.
